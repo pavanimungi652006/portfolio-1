@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mungi Pavani | Portfolio</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Poppins',sans-serif}
+html{scroll-behavior:smooth}
+body{background:#f4f6f9;color:#333;transition:.4s}
+body.dark{background:#121212;color:#eee}
+nav{position:sticky;top:0;background:#0077ff;color:#fff;padding:15px;display:flex;justify-content:space-between;z-index:1000}
+nav a{color:#fff;text-decoration:none;margin:0 10px}
+.hero{padding:80px 20px;text-align:center;background:linear-gradient(-45deg,#0077ff,#00d4ff,#4facfe,#0056d6);background-size:400% 400%;animation:gradient 10s ease infinite;color:white}
+@keyframes gradient{0%{background-position:0% 50%}50%{background-position:100% 50%}100%{background-position:0% 50%}}
+.profile-pic{width:180px;height:180px;border-radius:50%;border:5px solid white;object-fit:cover;transition:.4s}
+.profile-pic:hover{transform:scale(1.08)}
+.container{width:90%;max-width:1100px;margin:auto}
+section{padding:50px 20px}
+h2{text-align:center;color:#0077ff;margin-bottom:25px}
+.card{background:#fff;padding:25px;margin:20px 0;border-radius:15px;box-shadow:0 5px 15px rgba(0,0,0,.1);transition:.3s}
+.dark .card{background:#1f1f1f}
+.card:hover{transform:translateY(-8px)}
+.btn{display:inline-block;padding:12px 20px;background:#0077ff;color:#fff;text-decoration:none;border-radius:25px;margin:10px;transition:.3s}
+.btn:hover{transform:translateY(-4px)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:15px}
+.skill{background:#fff;padding:15px;border-radius:12px;text-align:center;box-shadow:0 3px 10px rgba(0,0,0,.1)}
+.dark .skill{background:#1f1f1f}
+.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:20px}
+.gallery img{width:100%;border-radius:12px}
+input,textarea{width:100%;padding:12px;margin:10px 0;border-radius:10px;border:1px solid #ccc}
+button{padding:12px 20px;background:#0077ff;color:#fff;border:none;border-radius:25px;cursor:pointer}
+.fade{opacity:0;transform:translateY(20px);transition:1s}
+.fade.show{opacity:1;transform:translateY(0)}
+#topBtn{position:fixed;bottom:20px;right:20px;padding:10px 15px;display:none}
+footer{text-align:center;padding:20px;background:#222;color:white}
+@media(max-width:768px){nav{flex-direction:column;align-items:center}}
+</style>
+</head>
+<body>
+
+<nav>
+<div><strong>Pavani</strong></div>
+<div>
+<a href="#about">About</a>
+<a href="#skills">Skills</a>
+<a href="#projects">Projects</a>
+<a href="#certifications">Certifications</a>
+<a href="#contact">Contact</a>
+<button onclick="toggleMode()">🌙</button>
+</div>
+</nav>
+
+<header class="hero">
+<img src="images/pavani.jpeg" class="profile-pic" alt="Pavani">
+<h1>Mungi Pavani</h1>
+<p id="typing"></p>
+<p>📧 pavanimungi@gmail.com | 📱 7032767345 | 📍 Srikakulam, Andhra Pradesh</p>
+<a href="resume.pdf" class="btn">Resume</a>
+<a href="https://www.linkedin.com/in/pavani-mungi-808641326/" class="btn">LinkedIn</a>
+<a href="https://github.com/pavanimungi652006" class="btn">GitHub</a>
+</header>
+
+<section id="about" class="fade">
+<div class="container">
+<h2>About Me</h2>
+<div class="card">
+Motivated Computer Science Engineering student with strong problem-solving skills and passion for software development, cloud computing and emerging technologies.
+</div>
+</div>
+</section>
+
+<section class="fade">
+<div class="container">
+<h2>Education</h2>
+<div class="card">B.Tech (CSE) – Aditya Institute of Technology and Management | CGPA: 8.6 | Graduation: 2027</div>
+<div class="card">Intermediate (MPC) – Narayana Junior College | 95.8%</div>
+<div class="card">SSC – Z.P High School | CGPA: 9.8</div>
+</div>
+</section>
+
+<section id="skills" class="fade">
+<div class="container">
+<h2>Technical Skills</h2>
+<div class="grid">
+<div class="skill">Python</div><div class="skill">Java</div><div class="skill">C</div><div class="skill">C++</div>
+<div class="skill">HTML</div><div class="skill">CSS</div><div class="skill">JavaScript</div>
+<div class="skill">MySQL</div><div class="skill">Firebase</div><div class="skill">Node.js</div>
+<div class="skill">AWS</div><div class="skill">Django</div>
+</div>
+</div>
+</section>
+
+<section id="projects" class="fade">
+<div class="container">
+<h2>Projects</h2>
+<div class="card">
+<h3>Vehicle Service Booking System</h3>
+<p>Responsive web application for vehicle service booking and tracking.</p>
+<ul>
+<li>HTML, CSS, JavaScript</li>
+<li>Firebase Authentication</li>
+<li>Realtime Database Integration</li>
+<li>Node.js Backend Services</li>
+<li>Appointment Tracking System</li>
+</ul>
+<br>
+<a href="https://vehicle-service-d5jp.onrender.com/" class="btn">View Project</a>
+</div>
+</div>
+</section>
+
+<section class="fade">
+<div class="container">
+<h2>AWS Achievement</h2>
+<div class="card">
+<h3>AWS Academy Graduate</h3>
+<p>Successfully completed AWS Cloud Computing training and earned AWS certification.</p>
+</div>
+</div>
+</section>
+
+<section class="fade">
+<div class="container">
+<h2>Internship Experience</h2>
+<div class="card">
+Conducted surveys and awareness programs related to health, cleanliness, digital literacy and environmental sustainability.
+</div>
+</div>
+</section>
+<section id="certifications" class="fade">
+
+    <div class="container">
+
+        <h2>Certifications</h2>
+
+        <div class="gallery">
+
+            <img src="images/aws-cert.jpeg"
+                 alt="AWS Certification"
+                 onclick="openModal(this)">
+
+            <img src="images/nptel-ai.jpeg"
+                 alt="NPTEL AI Certification"
+                 onclick="openModal(this)">
+
+            <img src="images/django-cert.jpeg"
+                 alt="Django Certification"
+                 onclick="openModal(this)">
+
+        </div>
+
+    </div>
+
+</section>
+
+<section class="fade">
+<div class="container">
+<h2>Strengths</h2>
+<div class="grid">
+<div class="skill">Problem Solving</div>
+<div class="skill">Hard Working</div>
+<div class="skill">Quick Learner</div>
+<div class="skill">Leadership</div>
+<div class="skill">Teamwork</div>
+<div class="skill">Optimistic</div>
+</div>
+</div>
+</section>
+
+<section id="contact" class="fade">
+<div class="container">
+<h2>Contact Me</h2>
+<form action="https://formspree.io/f/mvznqrer" method="POST">
+<input type="text" name="name" placeholder="Your Name" required>
+<input type="email" name="email" placeholder="Your Email" required>
+<textarea name="message" rows="5" placeholder="Your Message" required></textarea>
+<button type="submit">Send Message</button>
+</form>
+</div>
+</section>
+
+<button id="topBtn" onclick="window.scrollTo({top:0,behavior:'smooth'})">↑</button>
+
+<footer>© 2026 Mungi Pavani | Designed with HTML, CSS & JavaScript</footer>
+
+<script>
+const text="AWS Certified | Python Developer | Web Developer | CSE Student";
+let i=0;
+function type(){
+ if(i<text.length){document.getElementById("typing").innerHTML+=text.charAt(i);i++;setTimeout(type,80);}
+}
+type();
+
+function toggleMode(){document.body.classList.toggle('dark');}
+
+window.addEventListener('scroll',()=>{
+ document.querySelectorAll('.fade').forEach(el=>{
+  if(el.getBoundingClientRect().top<window.innerHeight-100){el.classList.add('show');}
+ });
+ document.getElementById('topBtn').style.display=window.scrollY>300?'block':'none';
+});
+</script>
+
+</body>
+</html>
